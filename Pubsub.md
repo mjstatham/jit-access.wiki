@@ -1,10 +1,9 @@
 # Pub/Sub Integration
-<li><a href="## Overview">Overview</a></li>
-<li><a href="## Pub/Sub Integration Setup">Setup</a></li>
-<li><a href="## Pub/Sub Message Format">Message Structure</a></li>
+<li><a href="#overview">Overview</a></li>
+<li><a href="#pubsub-integration-setup">Setup</a></li>
+<li><a href="#pubsub-message-format">Message Structure</a></li>
 <p></p>
-
-
+ 
 ## Overview
 The Pub/Sub integration feature publishes certain JIT-Access events to a Pub/Sub topic.
 
