@@ -9,6 +9,7 @@
 * [Upgrade JIT Access 🡥](https://cloud.google.com/architecture/manage-just-in-time-privileged-access-to-project#upgrade_just-in-time_access)
 * [Configure multi party approval](Configure-Multi-Party-Approval)
 * [Granting access to VPC service perimeters](Granting-access-to-VPC-service-perimeters)
+* [Publishing events to Pub/Sub](Pubsub)
 
 **Reference**
 
