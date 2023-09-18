@@ -257,7 +257,7 @@ The Just-In-Time Access application supports the following environment variables
     <td>
         <p>Specifies a Pub/Sub topic name to send JIT Access events to. The topic name is obtained after creation of a Pub/Sub topic and is expected in the format <code>projects/project-name/topics/jit-notifications</code> or similar. </p>
         <p>To allow JIT-Access to write messages to Pub/Sub, you must grant the service account the <code>roles/pubsub.publisher</code> permission to the Pub/Sub topic.</p>
-        <p>More details on the integration are detailed <a href="Pubsub.md">here</a>.</p>
+        <p>More details on the integration are detailed <a href="Pubsub">here</a>.</p>
     </td>
     <td>Optional</td>
     <td></td>
