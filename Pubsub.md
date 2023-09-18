@@ -70,13 +70,13 @@ Create Pub/Sub subscribers for each application which will consume messages from
 Events are sent using a generic JSON encoding using the following general format:
 ```
 {
-"payload": {
-"role": "roles/browser", // requested iam role
-"user": "user@example.com", //requested user email
-"conditions": {}
-"approvals": {}
-"project_id": "my-project-id" // requested project ID
-}
+  "payload": {
+    "role": "roles/browser", // requested iam role
+    "user": "user@example.com", //requested user email
+    "conditions": {},
+    "approvals": {},
+    "project_id": "my-project-id" // requested project ID
+  }
 }
 ```
 ### Binding Event
@@ -89,19 +89,19 @@ The binding event contains details of the IAM condition used for the binding. Th
 <b>Data attribute:</b>
 ```
 {
-"payload": {
-"role": "roles/browser", // requested iam role
-"user": "user@example.com", //requested user email
-"conditions": {
-"expression": {
-"start": "2023-07-19T02:31:43Z", //binding start time in YYYY-MM-DDTHH:MM:SSZ
-"end": "2023-07-19T02:36:43Z" //binding end time in YYYY-MM-DDTHH:MM:SSZ
-},
-"title": "JIT-Access activation",
-"description": "approval type, justification"
-},
-"project_id": "my-project-id" // requested project ID
-}
+  "payload": {
+    "role": "roles/browser", // requested iam role
+    "user": "user@example.com", //requested user email
+    "conditions": {
+      "expression": {
+        "start": "2023-07-19T02:31:43Z", //binding start time in YYYY-MM-DDTHH:MM:SSZ
+        "end": "2023-07-19T02:36:43Z" //binding end time in YYYY-MM-DDTHH:MM:SSZ
+      },
+      "title": "JIT-Access activation",
+      "description": "approval type, justification"
+    },
+    "project_id": "my-project-id" // requested project ID
+  }
 }
 ```
 ### Approval Event
@@ -114,25 +114,23 @@ The approval event contains details of the requested approvers as well as the un
 <b>Data attribute:</b>
 ```
 {
-"payload": {
-"role": "roles/browser", // requested iam role
-"user": "user@example.com", //requested user email
-"conditions": {
-"title": "JIT approval request",
-"description": "requesting approval, justification: message",
-},
-"approvals": {
-"activationExpiry": "2023-07-19T02:31:43Z", //activation expiry time in YYYY-MM-DDTHH:MM:SSZ
-"activationUrl": "https://jit.example.com/?activation=abcd", // url including json web token
-"duration": "PT15M", // requested access duration
-"requestPeers": [
-{
-"email": "peer@example.com" //peer user email
-}
-],
-},
-"project_id": "my-project-id" // requested project ID
-}
+  "payload": {
+    "role": "roles/browser", // requested iam role
+    "user": "user@example.com", //requested user email
+    "conditions": {
+      "title": "JIT approval request",
+      "description": "requesting approval, justification: message",
+    },
+    "approvals": {
+      "activationExpiry": "2023-07-19T02:31:43Z", //activation expiry time in YYYY-MM-DDTHH:MM:SSZ
+      "activationUrl": "https://jit.example.com/?activation=abcd", // url including json web token
+      "duration": "PT15M", // requested access duration
+      "requestPeers": [{
+        "email": "peer@example.com" //peer user email
+      }],
+    },
+    "project_id": "my-project-id" // requested project ID
+  }
 }
 ```
 ### Error Event
